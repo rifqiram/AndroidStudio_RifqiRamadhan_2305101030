@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SecondActivity</string>
+    <string name="welcome_main">Welcome to Main Activity</string>
+    <string name="welcome_second">Welcome to Second Activity</string>
+
+    <string name="menu_second_activity">Go to Second Activity</string>
+    <string name="menu_show_toast">Show Toast</string>
+    <string name="menu_exit">Exit</string>
+</resources>
