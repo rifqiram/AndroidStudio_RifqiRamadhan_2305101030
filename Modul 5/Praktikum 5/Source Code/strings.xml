@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Praktikum5App_Intent</string>
+    <string name="open_second_activity">Ini SecondActivity</string>
+
+</resources>
